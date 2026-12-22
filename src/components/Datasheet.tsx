@@ -205,17 +205,19 @@ function Path() {
                           c.track === 'robotics' ? 'bg-ember' : 'bg-graphite/50'
                         }`}
                       />
-                      <a
-                        href={c.url}
-                        target="_blank"
-                        rel="noreferrer noopener"
-                        className="link-underline font-medium text-graphite hover:text-ember"
-                      >
-                        {c.title}
-                        <span className="u-meta ml-2 text-graphite/45">
-                          {c.track === 'course' ? 'verify ↗' : 'PDF ↗'}
-                        </span>
-                      </a>
+                      {c.url ? (
+                        <a
+                          href={c.url}
+                          target="_blank"
+                          rel="noreferrer noopener"
+                          className="link-underline font-medium text-graphite hover:text-ember"
+                        >
+                          {c.title}
+                          <span className="u-meta ml-2 text-graphite/45">verify ↗</span>
+                        </a>
+                      ) : (
+                        <span className="font-medium text-graphite">{c.title}</span>
+                      )}
                     </span>
                     <span className="mt-1 block pl-[1.125rem] text-[0.88rem] text-graphite/60 md:hidden">
                       {c.detail}

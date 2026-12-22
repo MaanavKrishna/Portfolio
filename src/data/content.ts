@@ -238,8 +238,8 @@ export const certifications: {
   issuer: string
   track: 'course' | 'robotics'
   detail: string
-  /** Coursera verification page, or a PDF served from public/ */
-  url: string
+  /** Public verification page, when there is one */
+  url?: string
 }[] = [
   {
     title: 'Programming for Everybody (Python)',
@@ -267,28 +267,24 @@ export const certifications: {
     issuer: 'Robotics program',
     track: 'robotics',
     detail: 'Electronics and circuit building, hands on the components.',
-    url: 'Electro-Blocks-Certificate.pdf',
   },
   {
     title: 'Ranger Robotics',
     issuer: 'Robotics program',
     track: 'robotics',
     detail: 'Building and programming robots — motor control and sensor reads.',
-    url: 'Ranger-Certificate.pdf',
   },
   {
     title: 'Codey Robotics',
     issuer: 'Robotics program',
     track: 'robotics',
     detail: 'Programming the Codey robot in block-based logic and Python.',
-    url: 'Codey-Certificate.pdf',
   },
   {
     title: 'Quadrino Robotics',
     issuer: 'Robotics program',
     track: 'robotics',
     detail: 'Flight control and advanced robotic mechanics.',
-    url: 'Quadrino-Certificate.pdf',
   },
 ]
 
